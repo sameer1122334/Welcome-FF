@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #111, #ff4500);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 40px;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+.about {
+    padding: 40px;
+}
+
+.about button {
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: #ffcc00;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.about button:hover {
+    background-color: #ffaa00;
+}
+
+.features {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+}
+
+.features ul {
+    list-style: none;
+    padding: 0;
+}
+
+.features li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+footer {
+    padding: 20px;
+    background-color: black;
+}
